@@ -1,0 +1,27 @@
+{
+  "magic_missile": {
+    "name": "Magic Missile",
+    "base_damage": 20,
+    "beats": [
+      0.5,
+      1.0
+    ],
+    "window": 0.15,
+    "flavor_text": "A basic fundamental spell all wizards learn, converting mana into a couple of weak projectiles.",
+    "hit_text": "The spell connects into the enemy.",
+    "mana_cost": 1
+  },
+  "arcane_barrage": {
+    "name": "Arcane Barrage",
+    "base_damage": 40,
+    "beats": [
+      0.8,
+      1.2,
+      1.6,
+      2.0
+    ],
+    "window": 0.12,
+    "flavor_text": "A more advanced version of magic missile, involving many more projectiles.",
+    "mana_cost": 5
+  }
+}

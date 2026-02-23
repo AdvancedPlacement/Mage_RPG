@@ -1,0 +1,17 @@
+{
+  "cellar_01": {
+    "description": "A damp cellar smelling of ancient parchment.",
+    "exits": {
+      "north": "library_01"
+    },
+    "items": [
+      "dusty_tome"
+    ]
+  },
+  "library_01": {
+    "description": "Shelves of books tower above you.",
+    "exits": {
+      "south": "cellar_01"
+    }
+  }
+}
