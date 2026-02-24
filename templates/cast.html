@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Spellbook</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>YOUR SPELLBOOK</h1>
+
+    <div class="spell-list">
+        {% for id, data in spells.items() %}
+        <div class="spell-card">
+            <h2>{{ data.name }}</h2>
+            <p><i>"{{ data.flavor_text }}"</i></p>
+            <p>Beats: {{ data.beats|length }} | Window: {{ data.window }}s</p>
+            <a href="/play/{{ id }}"><button>SELECT</button></a>
+        </div>
+        {% endfor %}
+    </div>
+
+    <br>
+    <a href="/" style="color: #add8e6;">Back to Overworld</a>
+</body>
+
+</html>

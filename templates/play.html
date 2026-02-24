@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Casting...</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1 id="spellName" data-name="{{ spell.name }}">Casting...</h1>
+
+    <div id="track">
+        <div id="indicator"></div>
+    </div>
+
+    <h2 id="feedback">Press SPACE on the green lines!</h2>
+
+    <input type="hidden" id="beatData" value='{{ spell.beats|tojson }}'>
+    <input type="hidden" id="windowData" value="{{ spell.window }}">
+
+    <script src="/static/rhythm.js"></script>
+
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="/cast" style="color: #add8e6; text-decoration: none;">← Back to Spellbook</a>
+    </div>
+</body>
+
+</html>
+<script src="/static/rhythm.js"></script>

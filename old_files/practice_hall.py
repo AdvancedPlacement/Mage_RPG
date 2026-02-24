@@ -1,5 +1,5 @@
 import json
-from mage_engine import run_rhythm_engine
+from old_files.mage_engine import run_rhythm_engine
 #example spells 
 spells_db = {
     "magic_missile": {
